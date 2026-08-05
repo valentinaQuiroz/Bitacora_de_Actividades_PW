@@ -1,0 +1,267 @@
+:root {
+  --bg-dark: #0d0d0d;
+  --bg-panel: #161513;
+  --bg-panel-alt: #1c1a17;
+  --gold: #c9a24b;
+  --gold-light: #e6c878;
+  --text-main: #e8e4da;
+  --text-muted: #a39c8e;
+  --border-subtle: #2c2823;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+header,
+section,
+footer,
+aside,
+nav,
+article,
+figure,
+figcaption {
+  display: block;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.6;
+  color: var(--text-main);
+  background-color: var(--bg-dark);
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(201, 162, 75, 0.07), transparent 40%),
+    radial-gradient(circle at 85% 100%, rgba(201, 162, 75, 0.05), transparent 45%);
+  min-height: 100vh;
+}
+
+.wrapper {
+  max-width: 1000px;
+  margin: 40px auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--bg-panel);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- Header ---------- */
+header {
+  background: linear-gradient(180deg, #171512 0%, #0d0d0d 100%);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 40px 40px 0;
+  position: relative;
+}
+
+header h1 {
+  margin: 0;
+  padding-bottom: 34px;
+  font-weight: 400;
+  font-size: 40px;
+  letter-spacing: 1px;
+  color: var(--gold-light);
+  text-transform: uppercase;
+  text-align: center;
+}
+
+nav {
+  border-top: 1px solid var(--border-subtle);
+  background-color: var(--bg-panel-alt);
+  margin: 0 -40px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 12px 40px;
+  display: flex;
+  gap: 34px;
+  justify-content: center;
+}
+
+nav li a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;
+}
+
+nav li a:hover,
+nav li a.current {
+  color: var(--gold-light);
+  border-bottom: 1px solid var(--gold);
+}
+
+/* ---------- Contenido principal ---------- */
+.courses {
+  float: left;
+  width: 62%;
+  padding: 10px 30px 30px 40px;
+  border-right: 1px solid var(--border-subtle);
+}
+
+article {
+  clear: both;
+  overflow: auto;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+article:last-child {
+  border-bottom: none;
+}
+
+figure {
+  float: left;
+  width: 200px;
+  margin: 0 24px 0 0;
+  padding: 6px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background-color: var(--bg-panel-alt);
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+figcaption {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold);
+  padding-top: 8px;
+}
+
+hgroup {
+  margin-top: 4px;
+}
+
+hgroup h2 {
+  margin: 0 0 4px;
+  font-weight: 400;
+  font-size: 24px;
+  color: var(--gold-light);
+}
+
+hgroup h3 {
+  margin: 0 0 12px;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 15px;
+  color: var(--gold);
+}
+
+article p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* ---------- Sidebar ---------- */
+aside {
+  float: left;
+  width: 34%;
+  padding: 10px 40px 30px 0;
+}
+
+aside section {
+  margin-bottom: 30px;
+}
+
+aside h2 {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--gold);
+  font-weight: 400;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  color: var(--gold-light);
+}
+
+.popular-recipes a {
+  display: block;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 14.5px;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.popular-recipes a:hover {
+  color: var(--gold-light);
+  padding-left: 10px;
+}
+
+.contact-details p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.8;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  clear: both;
+  background-color: var(--bg-panel-alt);
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+  padding: 16px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 12.5px;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 800px) {
+  .wrapper {
+    margin: 0;
+    border-radius: 0;
+  }
+
+  header {
+    padding: 30px 20px 0;
+  }
+
+  header h1 {
+    font-size: 28px;
+    padding-bottom: 20px;
+  }
+
+  nav {
+    margin: 0 -20px;
+  }
+
+  nav ul {
+    padding: 12px 16px;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .courses,
+  aside {
+    float: none;
+    width: 100%;
+    padding: 20px;
+    border-right: none;
+  }
+
+  figure {
+    float: none;
+    width: 100%;
+    margin-bottom: 16px;
+  }
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos Culturales</title>
+    <!-- Fuente moderna -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/StylesPer01.css" />
+</head>
+
+<body>
+    <header class="top-banner">
+        <h1>Festival de Verano 2026</h1>
+    </header>
+
+    <!-- Contenido Principal Centrado -->
+    <main class="main-container">
+        <section class="card-content">
+            <p class="intro-text">Se lleva a cabo en el mes de Agosto todos los años en bogotá.</p>
+            <p class="highlight-text">Tenga en cuenta que los siguientes eventos son gratuitos y abierto para todo el
+                público</p>
+
+            <ul class="poetry-list">
+                <li>Recreación</li>
+                <li>Deportes</li>
+                <li>Grandes Eventos</li>
+            </ul>
+
+            <!-- Tabla Estructurada como la Original (con filas .head y .even) -->
+            <div class="table-wrapper">
+                <table>
+                    <tr class="head">
+                        <th></th>
+                        <th>Sur</th>
+                        <th>Centro</th>
+                        <th>Norte</th>
+                    </tr>
+                    <tr>
+                        <th>Torneo Tenis</th>
+                        <td>Lun, 3 Agost 2026<br />8 am</td>
+                        <td>Mar, 4 Agost 2026<br />8 am</td>
+                        <td>Mier, 5 Agost 2026<br />8am - 10am</td>
+                    </tr>
+                    <tr class="even">
+                        <th>Feria Gatronomica de Verano</th>
+                        <td>Jue, 6 Agost 2026<br />8am - 10pm</td>
+                        <td>Vier, 7 Agost 2026<br />8am - 10am</td>
+                        <td>Sab, 8 Agost 2026<br />8am - 5pm</td>
+                    </tr>
+                    <tr>
+                        <th>Grand Prix Nacional de Canotaje</th>
+                        <td>Dom, 9 Agost 2026<br />7am - 8pm</td>
+                        <td>Jue, 13 Agost 2026<br />7am - 8pm</td>
+                        <td>Vie, 14 Agost 2026<br />7am - 8pm</td>
+                    </tr>
+                    <tr class="even">
+                        <th>Campeonato Nacional Interligas de Hapkido</th>
+                        <td>Sab, 15 Agost 2026<br />8am - 5pm</td>
+                        <td>Dom, 16 Agost 2026<br />8am - 5pm</td>
+                        <td>Lun, 17 Agost 2026<br />8am - 5pm</td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Formulario Original Estilizado -->
+            <form action="index.html" method="get" class="form-section">
+                <fieldset>
+                    <legend>Registrese en el evento de su interes:</legend>
+
+                    <div class="form-field">
+                        <label class="title" for="name">Su Nombre:</label>
+                        <input type="text" name="name" id="name" placeholder="Ingrese su nombre">
+                    </div>
+
+                    <div class="form-field">
+                        <label class="title" for="email">Su correo:</label>
+                        <input type="text" name="email" id="email" placeholder="ejemplo@correo.com">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="location" class="title">Su centro cercano:</label>
+                        <select name="location" id="location">
+                            <option value="bo">Ciudad Bolivar</option>
+                            <option value="ib">Kennedy</option>
+                            <option value="ib">Chapinero</option>
+                            <option value="me">Teusaquillo</option>
+                            <option value="me">Usaquen</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field radio-container">
+                        <span class="title">Es Miembro de alguna Comunidad indigena?</span>
+                        <div class="radio-group">
+                            <label><input type="radio" name="member" value="si" /> Si</label>
+                            <label><input type="radio" name="member" value="no" /> No</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="submit">
+                    <input type="submit" value="Registro" />
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+
+</html>
